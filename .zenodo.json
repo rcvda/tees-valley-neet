@@ -1,0 +1,22 @@
+{
+  "title": "Tees Valley NEET & Re-engagement — a living dataset",
+  "description": "The figures and boundaries behind RCVDA's NEET & re-engagement dashboard for the five Tees Valley local authorities: 16–17 NEET (DfE), 16–24 and 18–24 youth claimant demand (ONS Claimant Count via Nomis over ONS population), schools context (DfE KS4 destinations, FSM, absence), and re-engagement provision (provider programme counts). GSS-keyed Local Authority District boundaries included. Published by Redcar & Cleveland Voluntary Development Agency (RCVDA).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Neal, Peter",
+      "orcid": "0009-0005-8101-5785",
+      "affiliation": "Redcar & Cleveland Voluntary Development Agency (RCVDA)"
+    }
+  ],
+  "keywords": [
+    "NEET",
+    "re-engagement",
+    "Tees Valley",
+    "youth unemployment",
+    "claimant count",
+    "open data"
+  ]
+}
