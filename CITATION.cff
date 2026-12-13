@@ -1,4 +1,5 @@
 cff-version: 1.2.0
+doi: 10.5281/zenodo.25157242
 message: "If you use this dataset, please cite it as below."
 title: "Tees Valley NEET & Re-engagement - a living dataset"
 abstract: "The figures and boundaries behind RCVDA's NEET & re-engagement dashboard for the five Tees Valley local authorities: 16-17 NEET (DfE), 16-24 and 18-24 youth claimant demand (ONS Claimant Count via Nomis over ONS population), schools context (DfE KS4 destinations, FSM, absence) and re-engagement provision (provider programme counts), with GSS-keyed Local Authority District boundaries."

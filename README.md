@@ -1,5 +1,7 @@
 # Tees Valley NEET & Re-engagement — a living dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25157242.svg)](https://doi.org/10.5281/zenodo.25157242)
+
 The figures and boundaries behind RCVDA's **NEET & re-engagement** dashboard for the five Tees Valley
 local authorities (Darlington, Hartlepool, Middlesbrough, Redcar & Cleveland, Stockton-on-Tees):
 16–17 NEET, 16–24 and 18–24 youth claimant demand, schools context, and the re-engagement provision.
